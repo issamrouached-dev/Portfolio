@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang="title">Portfolio Issam Rouached</title>
+    <link rel="icon" href="issam.png" type="image/png">
+
+    <link rel="stylesheet" href="home.css">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "JEUaKjoYau3zU-8_t",
+      });
+   })();
+</script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2><i class="fas fa-user"></i> <span data-lang="portfolio-title">My Portfolio</span></h2>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home" class="active"><i class="fas fa-home"></i> <span data-lang="nav-home">Home</span></a></li>
+                    <li><a href="#experience"><i class="fas fa-user"></i> <span data-lang="nav-experience">Experience</span></a></li>
+                    <li><a href="#projects"><i class="fas fa-code"></i> <span data-lang="nav-projects">Projects</span></a></li>
+                    <li><a href="#certificates"><i class="fas fa-certificate"></i> <span data-lang="nav-certifications">Certifications</span></a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> <span data-lang="nav-contact">Contact</span></a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button id="lang-toggle" class="lang-toggle">
+                <i class="fas fa-globe"></i>
+            </button>
+            <button id="mobile-menu-toggle" class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu">
+        <nav>
+            <ul>
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> <span data-lang="nav-home">Home</span></a></li>
+                <li><a href="#experience"><i class="fas fa-user"></i> <span data-lang="nav-experience">Experience</span></a></li>
+                <li><a href="#projects"><i class="fas fa-code"></i> <span data-lang="nav-projects">Projects</span></a></li>
+                <li><a href="#certificates"><i class="fas fa-certificate"></i> <span data-lang="nav-certifications">Certifications</span></a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> <span data-lang="nav-contact">Contact</span></a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <section id="index" class="hero">
+            <div class="hero-content">
+                <h1 data-lang="hero-name">Issam Rouached</h1>
+                <p class="hero-subtitle" data-lang="hero-subtitle">DevOps Engineer, SRE & Photographer</p>
+                <p class="hero-description" data-lang="hero-description">Passionate about DevOps, Site Reliability Engineering, and capturing moments through photography.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary" data-lang="btn-projects">View My Projects</a>
+                    <a href="#contact" class="btn secondary" data-lang="btn-contact">Contact Me</a>
+                    <a href="cv.pdf" target="_blank" class="btn secondary" data-lang="btn-cv">Download CV</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/issamrouached-dev" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/issam-rouached" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/rouached_issam" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="photo-container">
+                    <img src="issam.png" alt="Issam - Profile Photo" class="profile-photo">
+                    <div class="photo-glow"></div>
+                    <div class="photo-particles"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h4 data-lang="stat-projects">Projects Completed</h4>
+                <div class="number">1</div>
+            </div>
+            <div class="stat-card">
+                <h4 data-lang="stat-certifications">Certifications</h4>
+                <div class="number">2</div>
+            </div>
+            <div class="stat-card">
+                <h4 data-lang="stat-experience">Years Experience</h4>
+                <div class="number">2</div>
+            </div>
+            <div class="stat-card">
+                <h4 data-lang="stat-skills">Skills</h4>
+                <div class="number">3</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 data-lang="section-services">My Services</h2>
+            <div class="grid">
+            <div class="card">
+                <div class="icon"><i class="fas fa-server"></i></div>
+                <h3 data-lang="service-devops">DevOps Engineering</h3>
+                <p data-lang="service-devops-desc">Automating deployment pipelines, managing cloud infrastructure, and ensuring reliable system operations.</p>
+                <a href="#" class="btn" data-lang="btn-view">View My Projects</a>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 data-lang="service-sre">Site Reliability Engineering</h3>
+                <p data-lang="service-sre-desc">Ensuring high availability, monitoring systems, and implementing best practices for system reliability.</p>
+                <a href="#" class="btn" data-lang="btn-view">View My Work</a>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-camera"></i></div>
+                <h3 data-lang="service-photography">Photography</h3>
+                <p data-lang="service-photography-desc">Capturing moments and creating visual stories through professional photography services.</p>
+                <a href="#" class="btn" data-lang="btn-view">View Portfolio</a>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Building web applications with modern technologies including PHP, HTML, CSS, and more.</p>
+                <a href="#" class="btn">View Projects</a>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Continuous Learning</h3>
+                <p>Constantly updating skills in DevOps, SRE, and emerging technologies.</p>
+                <a href="#" class="btn">View Certifications</a>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-envelope"></i></div>
+                <h3>Contact Me</h3>
+                <p>Interested in collaboration? Feel free to contact me to discuss DevOps, SRE, or photography projects.</p>
+                <a href="#" class="btn">Send a Message</a>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <h2><i class="fas fa-briefcase"></i> <span data-lang="section-experience">Professional Experience</span></h2>
+            <div class="grid" id="experience-grid">
+                <div class="experience-card">
+                    <h3>Baccalaureate in Economics and Management</h3>
+                    <p class="company">2021</p>
+                    <p>Completed high school education with focus on economics and management.</p>
+                </div>
+                <div class="experience-card">
+                    <h3>Bachelor's in Business Computing</h3>
+                    <p class="company">2021-2024</p>
+                    <p>Pursuing degree in business computing with emphasis on IT applications in business.</p>
+                </div>
+               
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2><i class="fas fa-code-branch"></i> <span data-lang="section-projects">Completed Projects</span></h2>
+            <div class="grid" id="projects-grid">
+                <div class="project-card">
+                    <h3>Website Project for Tender Management</h3>
+                    <p>Developed a web application for managing tender calls.</p>
+                    <div class="tech-stack">PHP, HTML, CSS</div>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>DevOps Automation</h3>
+                    <p>CI/CD pipeline implementation and infrastructure automation.</p>
+                    <div class="tech-stack">Docker, Kubernetes, Jenkins</div>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Photography Portfolio</h3>
+                    <p>Personal photography portfolio showcasing various styles and techniques.</p>
+                    <div class="tech-stack">HTML5, CSS3, JavaScript</div>
+                    <a href="#" class="btn">View Portfolio</a>
+                </div>
+            </div>
+           
+        </section>
+
+        <section id="certificates" class="section">
+            <h2><i class="fas fa-certificate"></i> <span data-lang="section-certifications">Certifications</span></h2>
+            <div class="grid" id="certificates-grid">
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h3>Certified React Developer</h3>
+                    <p class="issuer">Meta (Facebook)</p>
+                    <p class="date">2022</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h3>AWS Certified Solutions Architect</h3>
+                    <p class="issuer">Amazon Web Services</p>
+                    <p class="date">2021</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h3>Google UX Design Certificate</h3>
+                    <p class="issuer">Google</p>
+                    <p class="date">2020</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h3>Full-Stack Web Development</h3>
+                    <p class="issuer">Udacity</p>
+                    <p class="date">2019</p>
+                </div>
+            </div>
+         
+        </section>
+
+        <section id="contact" class="section">
+            <h2><i class="fas fa-envelope"></i> <span data-lang="section-contact">Contact Me</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>rouachedissamri@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+216 28 293 930</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Gafsa, Tunisia</span>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name"id="name" name ="name" data-lang="form-name" required>
+                    <input type="email" placeholder="Your Email" id="email" name ="email" data-lang="form-email" required>
+                    <textarea placeholder="Your Message"id="message" name="message" data-lang="form-message" rows="5" required></textarea>
+                    <button type="submit" class="btn" onclick="sendMail()" data-lang="btn-send">Send</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p data-lang="footer-text">&copy; 2025 My Personal Website. Created by Rouached Issam.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
